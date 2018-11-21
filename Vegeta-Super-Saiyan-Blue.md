@@ -5,3 +5,5 @@
 | ------------- |:-------------:| -----:|
 | Nombre japonés      | 超サイヤ人ブルー| 超サイヤ人ブルー |
 | Debut     |  Dragon Ball Z: La Resurrección de 'F'     |   Episodio 24 |
+
+https://github.com/Jordix31/Markdown/wiki/Vegeta-Super-Saiyan
