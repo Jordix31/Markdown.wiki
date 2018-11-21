@@ -4,3 +4,4 @@
 
 
 (https://github.com/Jordix31/Markdown/wiki/Vegeta-Super-Saiyan)
+(https://github.com/Jordix31/Markdown/wiki/Vegeta-Super-Saiyan-Blue)
