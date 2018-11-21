@@ -7,3 +7,7 @@
 | ------------- |:-------------:| -----:|
 | Nombre japonés      | ベジータスーパーサイヤ人 | ベジータスーパーサイヤ人 2 |
 | Debut     | Episodio 129      |   Episodio 229|
+
+
+
+https://github.com/Jordix31/Markdown/wiki/Vegeta-Super-Saiyan-Blue
